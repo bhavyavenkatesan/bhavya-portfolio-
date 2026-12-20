@@ -5,7 +5,7 @@ const portfolioMarkup = "\n<a class=\"skip-link\" href=\"#main\">Skip to content
 export default function App() {
   useEffect(() => {
     const script = document.createElement('script');
-    script.src = '/assets/js/main.js';
+    script.src = `${import.meta.env.BASE_URL}assets/js/main.js`;
     script.defer = true;
     document.body.appendChild(script);
     return () => script.remove();
